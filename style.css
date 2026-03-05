@@ -1,0 +1,99 @@
+/* Fondo y contenedor */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Garamond', serif;
+  background-color: #1b1b1b;
+  color: #f5f1e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Contenedor central */
+.container {
+  background-color: #2c2c2c;
+  padding: 20px 40px;
+  border: 3px solid #6e4b1f;
+  border-radius: 15px;
+  box-shadow: 0 0 20px #000000aa;
+  text-align: center;
+  width: 400px;
+}
+
+/* Título */
+h1 {
+  margin-bottom: 20px;
+  color: #e6c57f;
+  text-shadow: 2px 2px #000;
+}
+
+/* Botones de dados */
+.dice-buttons button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: none;
+  background-color: #6e4b1f;
+  color: #f5f1e0;
+  cursor: pointer;
+  box-shadow: 0 2px #000;
+  transition: all 0.2s;
+}
+
+.dice-buttons button:hover {
+  background-color: #a2774f;
+  transform: translateY(-2px);
+}
+
+/* Controles cantidad y modificador */
+.controls {
+  margin: 15px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.controls label {
+  font-weight: bold;
+}
+
+.controls input {
+  width: 50px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #6e4b1f;
+  background-color: #1b1b1b;
+  color: #f5f1e0;
+  text-align: center;
+}
+
+/* Resultado */
+.result h2 {
+  margin: 15px 0;
+  font-size: 22px;
+  color: #e6c57f;
+  text-shadow: 1px 1px #000;
+}
+
+/* Historial */
+.history {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.history ul {
+  list-style-type: none;
+  padding-left: 0;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.history li {
+  margin-bottom: 5px;
+  padding: 3px 6px;
+  background-color: #3a3a3a;
+  border-radius: 5px;
+}
